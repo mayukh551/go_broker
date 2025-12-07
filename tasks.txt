@@ -1,0 +1,26 @@
+What to test
+- different scenarios of sub-pub-consume
+    - one client sub and consume, another client pub
+    - one client perform any action then connect
+    - one client connect, sub/pub, connect again
+    - what happens if I publish before subscribe
+
+- publish should return error if buffer full
+    - test send and receiver blocking in differnt golang files and for this broker
+
+Features
+- logging
+- authentication
+- fault tolerance
+- data persistence (save to logs, republish on server restart)
+- large volume data transfer (in GBs)
+- topic data structure
+- queueing loads of messages for subscribers
+- data routing
+- concurrency handling
+
+
+WIP
+- data persistence
+    - backup subscribers mapped with topics
+    - complete RePublish function to republish saved payload to given topics
